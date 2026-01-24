@@ -5,8 +5,6 @@
 
 [![Powered by SwanLab](https://img.shields.io/badge/Powered%20by-SwanLab-438440)](https://swanlab.cn/)
 
-[English](README_EN.md) | 简体中文
-
 </div>
 
 ## 📖 项目简介
